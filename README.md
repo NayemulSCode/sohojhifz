@@ -1,0 +1,80 @@
+# আল-কুরআনের নির্বাচিত আয়াত
+
+A static **Vite + React** web app: a curated set of Qur'anic passages, each with
+**Arabic (Uthmani) · বাংলা উচ্চারণ · বাংলা অর্থ · English · recitation**.
+No backend — all content is static and audio streams from a public CDN.
+
+## Run it
+
+```bash
+npm install
+npm run dev        # local dev server (http://localhost:5173)
+npm run build      # production build → dist/
+npm run preview    # preview the production build
+```
+
+Requires Node 18+.
+
+## Update it day by day
+
+Almost everything you'll touch lives in **`src/data/surahs.json`**.
+
+**Add a passage** — append an object to the array:
+
+```jsonc
+{
+  "id": "an-naba",                     // unique slug
+  "sura": 78,                           // surah number (drives the audio URL)
+  "nameBn": "আন-নাবা",
+  "nameEn": "An-Nabaʾ",
+  "range": "আয়াত ১–৫",
+  "ayat": [
+    {
+      "n": 1,
+      "arabic": "عَمَّ يَتَسَاءَلُونَ",   // Uthmani Arabic
+      "uccaron": "আম্মা ইয়াতাসা–আলূন।",  // Bangla transliteration (aid)
+      "ortho": "তারা পরস্পর কী বিষয়ে জিজ্ঞাসাবাদ করছে?",
+      "english": "About what are they asking one another?"
+    }
+  ]
+}
+```
+
+- **Order** in the file = order on the page, and the table of contents + numbers
+  update automatically.
+- **Mark transliteration** (madd/ghunnah) right in the `uccaron` string:
+  `–` short madd, `––` long madd, `্` sukūn, `‘` ʿayn, `'` hamza, `ঁ` ghunnah.
+- **Add a reciter** — add an entry to `src/data/reciters.js` using the folder
+  name from everyayah.com.
+
+Then `npm run build` (or just keep `npm run dev` running — it hot-reloads).
+
+After each working session, jot a line in **`daily-log.md`**.
+
+## Project layout
+
+```
+src/
+  data/      surahs.json (content) · reciters.js · index.js (loader + themes)
+  lib/       audio.js (everyayah URL builder)
+  hooks/     useAudioPlayer.js (one <audio>, queue, reciter)
+  components/ Hero · TableOfContents · SurahCard · Ayah · Player · Footer · ThemeToggle · Icons
+  index.css  the design system (tokens, light/dark, print)
+docs/
+  architecture/ system-design.md · ADR-0001-vite-react-static.md
+  design/       design-system.md
+  roadmap.md
+daily-log.md
+```
+
+## Notes
+
+- Audio needs internet (streamed from everyayah.com). Text works offline.
+- Transliteration is a learning aid, not a tajwīd authority.
+- Arabic text was verified byte-for-byte against an authoritative Uthmani source.
+
+## Deploy (any static host)
+
+`npm run build` produces `dist/`. `vite.config.js` sets `base: './'`, so `dist/`
+works at a domain root **or** in a subfolder (cPanel, GitHub Pages project page,
+etc.). Upload `dist/` — nothing else to run.
