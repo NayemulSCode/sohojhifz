@@ -168,8 +168,21 @@ body {
 .mg-caret { color: var(--gold); transition: transform .2s; font-size: 18px; }
 .marks-guide[open] .mg-caret { transform: rotate(180deg); }
 .mg-body { padding: 4px 20px 18px; border-top: 1px solid var(--rule); }
-.mg-body ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
+.mg-intro { margin: 14px 0 0; font-size: 13.5px; color: var(--ink-soft); font-family: 'Hind Siliguri', sans-serif; }
+.mg-body ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 12px; }
 .mg-body li { display: flex; align-items: flex-start; gap: 14px; }
+.mg-play {
+  flex: 0 0 34px; width: 34px; height: 34px; margin-left: auto; margin-top: 2px;
+  border-radius: 50%; cursor: pointer; border: 1px solid var(--gold-soft);
+  background: var(--uccaron-bg); color: var(--emerald);
+  display: flex; align-items: center; justify-content: center;
+  transition: background .16s, color .16s;
+}
+.mg-play svg { width: 16px; height: 16px; fill: currentColor; }
+.mg-play:hover { background: var(--emerald); color: var(--head-fg); border-color: var(--emerald); }
+.mg-play.is-playing { background: var(--emerald); color: var(--head-fg); border-color: var(--emerald); }
+.mg-play.is-loading { color: var(--gold); }
+.mg-play.is-loading svg { fill: none; animation: spin 900ms linear infinite; }
 .mg-sym {
   flex: 0 0 64px; text-align: center; font-family: 'Amiri', 'Noto Serif Bengali', serif;
   font-size: 18px; color: var(--gold); background: var(--uccaron-bg);
@@ -360,6 +373,6 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid
   .card-head { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .toc { page-break-after: always; }
   a { color: inherit; }
-  .play, .play-all, .player, .reciter-row, .theme-toggle { display: none !important; }
+  .play, .play-all, .player, .reciter-row, .theme-toggle, .marks-guide { display: none !important; }
   .ayah.is-current { background: none; box-shadow: none; }
 }

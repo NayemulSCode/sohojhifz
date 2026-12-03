@@ -37,6 +37,19 @@ print([w for w in t.split() if 'ٓ' in w])   # -> ['ٱلضَّآلِّينَ']
 
 ## Marking progress
 
-Done (full marking): **As-Saffat 109–116**, **Al-Fātiḥah**, **Al-Ikhlāṣ**,
-**Al-Falaq**, **An-Nās**, **Al-ʿAṣr**. The rest are being marked in reviewed
-batches, keeping the same scheme and density. Update this list as batches land.
+Done (full marking):
+- **Batch 0:** As-Saffat 109–116
+- **Batch 1:** Al-Fātiḥah, Al-Ikhlāṣ, Al-Falaq, An-Nās, Al-ʿAṣr
+- **Batch 2:** Ayat al-Kursī (2:255), Baqarah 152 & 284, Aʿrāf 56, Tawbah 119,
+  Hūd 112, Ibrāhīm 7, Ṭā-Hā 114, Anbiyāʾ 87, Ḥajj 77, Dhāriyāt 56, Mulk 1,
+  Furqān 63, Zumar 53, Fuṣṣilat 30
+
+Remaining (longer passages): Baqarah 21/25/286/153-156, Āl ʿImrān 102/103/159,
+Nisāʾ 36/58, Māʾidah 3/8, Anʿām 162-163, Anfāl 46, Yūnus 57, Naḥl 90, Isrāʾ 23-24,
+Kahf 10, Muʾminūn 1-11, Nūr 35, Aḥzāb 56, Ḥashr 18, Fatḥ 29. Marked in reviewed
+batches, same scheme/density. Update this list as batches land.
+
+### On-screen guide
+The app shows a collapsible **তিলাওয়াতের চিহ্ন** guide (`MarksGuide.jsx`) that
+explains each mark and plays an example ayah per mark (in the chosen reciter's
+voice). Example ayat are referenced by `{sura, ayah}` and must exist in the data.

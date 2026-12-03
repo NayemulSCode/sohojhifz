@@ -39,7 +39,7 @@ export default function App() {
 
       <Hero reciter={player.reciter} onReciterChange={player.setReciter} />
 
-      <MarksGuide />
+      <MarksGuide player={player} />
 
       <CategoryFilter active={filter} onChange={(f) => { setFilter(f); player.stop() }} counts={counts} />
 
