@@ -1,9 +1,9 @@
 {
-  "name": "al-quran-nirbachito-ayat",
+  "name": "sohojhifz",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "আল-কুরআনের নির্বাচিত আয়াত — Arabic (Uthmani) + Bangla transliteration + Bangla & English meaning + recitation. Static Vite + React app.",
+  "description": "সহজ হিফয (Sohoj Hifz) — curated Qur'anic du'ās, ayāt and events that are easy to memorize, each with Arabic (Uthmani) + Bangla transliteration + Bangla & English meaning + recitation. Static Vite + React app.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

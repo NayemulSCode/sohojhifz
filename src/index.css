@@ -153,6 +153,30 @@ body {
 }
 .reciter-row select:focus { outline: 2px solid var(--gold-soft); outline-offset: 2px; }
 
+/* ---------- Category filter ---------- */
+.cat-filter {
+  display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+  margin: 34px auto 0; max-width: 720px;
+}
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  font-family: 'Noto Serif Bengali', serif; font-size: 14px;
+  padding: 6px 14px; border-radius: 22px;
+  border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink-soft);
+  transition: background .16s, color .16s, border-color .16s;
+}
+.chip:hover { border-color: var(--gold-soft); color: var(--ink); }
+.chip.is-on {
+  background: linear-gradient(120deg, var(--emerald-head-1), var(--emerald-head-2));
+  color: var(--head-fg); border-color: var(--emerald-deep);
+}
+.chip-n {
+  font-family: 'Cormorant Garamond', serif; font-size: 12px; line-height: 1;
+  padding: 2px 6px; border-radius: 10px; background: rgba(0, 0, 0, .12); color: inherit;
+}
+.chip.is-on .chip-n { background: rgba(0, 0, 0, .22); color: var(--gold-soft); }
+.empty { text-align: center; color: var(--ink-soft); margin: 40px 0; font-size: 15px; }
+
 /* ---------- Table of contents ---------- */
 .toc { margin: 44px 0 10px; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2); padding: 22px 24px; }
 .toc h3 { margin: 0 0 14px; color: var(--emerald); font-size: 17px; font-weight: 700; display: flex; align-items: center; gap: 10px; }

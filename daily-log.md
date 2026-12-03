@@ -5,6 +5,18 @@ anything to remember. This is the "update it day by day" file.
 
 ---
 
+## 2026-12-03 (later) — Named + categorised
+- Named the project **সহজ হিফয · Sohoj Hifz** (for Bangla speakers). Rebranded
+  hero, tagline, title, package, README. Repo: NayemulSCode/sohojhifz.
+- Added **categories** (দোয়া · সালাম · আদেশ-নিষেধ · রোজা · ফযিলত · হিকমা ও জ্ঞান ·
+  ঘটনা · নির্বাচিত) with filter chips in the hero. Chips appear only for
+  categories that have entries. Stable ids now `s<sura>-<ayah>`.
+- Tagged the existing 41 passages (আদেশ ১৪, দোয়া ৯, ফযিলত ৮, হিকমা ৭, সালাম ২,
+  নির্বাচিত ১). `roza` / `ghotona` ready for new verses.
+- **Next:** add রোজা / ফযিলত / হিকমা / ঘটনা passages; finish tajwīd marking.
+
+---
+
 ## 2026-12-03 — Project born
 - Converted the single-file HTML prototype into a **Vite + React** static app.
 - Imported **41 passages / 84 ayat** from the verified HTML into

@@ -20,3 +20,22 @@ export const THEMES = [
 ]
 
 export const totalAyat = surahs.reduce((sum, s) => sum + s.ayat.length, 0)
+
+// Categories (for the memorize-by-type filter), in display order.
+// Add a verse to a category by putting its slug in that entry's `categories`.
+export const CATEGORIES = [
+  { slug: 'dua', bn: 'দোয়া', en: "Du'ā" },
+  { slug: 'salam', bn: 'সালাম', en: 'Salām' },
+  { slug: 'adesh', bn: 'আদেশ-নিষেধ', en: 'Commands' },
+  { slug: 'roza', bn: 'রোজা', en: 'Fasting' },
+  { slug: 'fozilot', bn: 'ফযিলত', en: 'Virtue' },
+  { slug: 'hikmah', bn: 'হিকমা ও জ্ঞান', en: 'Wisdom' },
+  { slug: 'ghotona', bn: 'ঘটনা', en: 'Events' },
+  { slug: 'nirbachito', bn: 'নির্বাচিত', en: 'Selected' },
+]
+
+// Only the categories that actually have at least one entry, in display order.
+export function usedCategories() {
+  const present = new Set(surahs.flatMap((s) => s.categories || []))
+  return CATEGORIES.filter((c) => present.has(c.slug))
+}

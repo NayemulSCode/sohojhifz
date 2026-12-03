@@ -7,12 +7,11 @@ export default function Hero({ reciter, onReciterChange }) {
     <section className="hero">
       <Ornament className="ornament" />
       <div className="bismillah" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-      <h1>আল-কুরআনের নির্বাচিত আয়াত</h1>
-      <div className="sub">Arabic · Uccaron · Ortho · English</div>
+      <h1>সহজ হিফয</h1>
+      <div className="sub">Sohoj Hifz</div>
       <p className="lead">
-        তাওহীদ, তাকওয়া, ইবাদত, ন্যায়বিচার, ধৈর্য, তাওয়াক্কুল, ক্ষমা, দোয়া ও উত্তম
-        চরিত্র—ইসলামের মৌলিক শিক্ষাসমূহের নির্বাচিত আয়াত, আরবি উচ্চারণ, বাংলা অর্থ ও
-        ইংরেজি অনুবাদসহ।
+        কুরআনের নির্বাচিত দোয়া, আয়াত ও ঘটনা—যেগুলো সহজে মুখস্থ করা যায়। প্রতিটির
+        সাথে আরবি, বাংলা উচ্চারণ, বাংলা অর্থ, ইংরেজি অনুবাদ ও তিলাওয়াত।
       </p>
       <ReciterPicker value={reciter} onChange={onReciterChange} />
       <div className="rule-gold"><span /></div>

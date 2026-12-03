@@ -1,7 +1,9 @@
-# আল-কুরআনের নির্বাচিত আয়াত
+# সহজ হিফয · Sohoj Hifz
 
-A static **Vite + React** web app: a curated set of Qur'anic passages, each with
-**Arabic (Uthmani) · বাংলা উচ্চারণ · বাংলা অর্থ · English · recitation**.
+A static **Vite + React** web app for Bangla speakers: curated Qur'anic
+**du'ās, ayāt and events that are easy to memorize**, grouped by topic
+(দোয়া · সালাম · আদেশ-নিষেধ · রোজা · ফযিলত · হিকমা ও জ্ঞান · ঘটনা · নির্বাচিত).
+Each entry shows **Arabic (Uthmani) · বাংলা উচ্চারণ · বাংলা অর্থ · English · recitation**.
 No backend — all content is static and audio streams from a public CDN.
 
 ## Run it
@@ -23,11 +25,13 @@ Almost everything you'll touch lives in **`src/data/surahs.json`**.
 
 ```jsonc
 {
-  "id": "an-naba",                     // unique slug
+  "id": "s78-1",                       // unique id: s<sura>-<first ayah>
   "sura": 78,                           // surah number (drives the audio URL)
   "nameBn": "আন-নাবা",
   "nameEn": "An-Nabaʾ",
   "range": "আয়াত ১–৫",
+  "categories": ["ghotona"],           // one or more: dua, salam, adesh, roza,
+                                        //   fozilot, hikmah, ghotona, nirbachito
   "ayat": [
     {
       "n": 1,
@@ -42,6 +46,10 @@ Almost everything you'll touch lives in **`src/data/surahs.json`**.
 
 - **Order** in the file = order on the page, and the table of contents + numbers
   update automatically.
+- **Categories** drive the filter chips in the hero. A category chip appears only
+  when at least one entry uses it — so `roza` / `ghotona` show up the moment you
+  add a verse to them. An entry can be in several categories. Labels live in
+  `CATEGORIES` in `src/data/index.js`.
 - **Mark transliteration** (madd/ghunnah) right in the `uccaron` string:
   `–` short madd, `––` long madd, `্` sukūn, `‘` ʿayn, `'` hamza, `ঁ` ghunnah.
 - **Add a reciter** — add an entry to `src/data/reciters.js` using the folder

@@ -1,10 +1,13 @@
 [
   {
-    "id": "al-f-ti-ah",
+    "id": "s1-1",
     "sura": 1,
     "nameBn": "আল-ফাতিহা",
     "nameEn": "Al-Fātiḥah",
     "range": "আয়াত ১–৭ · সম্পূর্ণ সূরা",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 1,
@@ -58,11 +61,14 @@
     ]
   },
   {
-    "id": "al-baqarah",
+    "id": "s2-21",
     "sura": 2,
     "nameBn": "আল-বাকারা",
     "nameEn": "Al-Baqarah",
     "range": "আয়াত ২১",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 21,
@@ -74,11 +80,14 @@
     ]
   },
   {
-    "id": "al-baqarah",
+    "id": "s2-25",
     "sura": 2,
     "nameBn": "আল-বাকারা",
     "nameEn": "Al-Baqarah",
     "range": "আয়াত ২৫",
+    "categories": [
+      "fozilot"
+    ],
     "ayat": [
       {
         "n": 25,
@@ -90,11 +99,14 @@
     ]
   },
   {
-    "id": "al-baqarah",
+    "id": "s2-286",
     "sura": 2,
     "nameBn": "আল-বাকারা",
     "nameEn": "Al-Baqarah",
     "range": "আয়াত ২৮৬",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 286,
@@ -106,11 +118,14 @@
     ]
   },
   {
-    "id": "al-baqarah",
+    "id": "s2-255",
     "sura": 2,
     "nameBn": "আল-বাকারা · আয়াতুল কুরসি",
     "nameEn": "Al-Baqarah",
     "range": "আয়াত ২৫৫",
+    "categories": [
+      "fozilot"
+    ],
     "ayat": [
       {
         "n": 255,
@@ -122,11 +137,14 @@
     ]
   },
   {
-    "id": "al-baqarah",
+    "id": "s2-284",
     "sura": 2,
     "nameBn": "আল-বাকারা",
     "nameEn": "Al-Baqarah",
     "range": "আয়াত ২৮৪",
+    "categories": [
+      "hikmah"
+    ],
     "ayat": [
       {
         "n": 284,
@@ -138,11 +156,14 @@
     ]
   },
   {
-    "id": "al-baqarah",
+    "id": "s2-152",
     "sura": 2,
     "nameBn": "আল-বাকারা",
     "nameEn": "Al-Baqarah",
     "range": "আয়াত ১৫২–১৫৬",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 152,
@@ -182,11 +203,14 @@
     ]
   },
   {
-    "id": "l-i-imr-n",
+    "id": "s3-102",
     "sura": 3,
     "nameBn": "আলে ইমরান",
     "nameEn": "Āl-i ʿImrān",
     "range": "আয়াত ১০২",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 102,
@@ -198,11 +222,14 @@
     ]
   },
   {
-    "id": "l-i-imr-n",
+    "id": "s3-103",
     "sura": 3,
     "nameBn": "আলে ইমরান",
     "nameEn": "Āl-i ʿImrān",
     "range": "আয়াত ১০৩",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 103,
@@ -214,11 +241,14 @@
     ]
   },
   {
-    "id": "l-i-imr-n",
+    "id": "s3-159",
     "sura": 3,
     "nameBn": "আলে ইমরান",
     "nameEn": "Āl-i ʿImrān",
     "range": "আয়াত ১৫৯",
+    "categories": [
+      "hikmah"
+    ],
     "ayat": [
       {
         "n": 159,
@@ -230,11 +260,14 @@
     ]
   },
   {
-    "id": "an-nis",
+    "id": "s4-36",
     "sura": 4,
     "nameBn": "আন-নিসা",
     "nameEn": "An-Nisāʾ",
     "range": "আয়াত ৩৬",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 36,
@@ -246,11 +279,14 @@
     ]
   },
   {
-    "id": "an-nis",
+    "id": "s4-58",
     "sura": 4,
     "nameBn": "আন-নিসা",
     "nameEn": "An-Nisāʾ",
     "range": "আয়াত ৫৮",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 58,
@@ -262,11 +298,14 @@
     ]
   },
   {
-    "id": "al-m-idah",
+    "id": "s5-8",
     "sura": 5,
     "nameBn": "আল-মায়িদাহ",
     "nameEn": "Al-Māʾidah",
     "range": "আয়াত ৮",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 8,
@@ -278,11 +317,14 @@
     ]
   },
   {
-    "id": "al-m-idah",
+    "id": "s5-3",
     "sura": 5,
     "nameBn": "আল-মায়িদাহ",
     "nameEn": "Al-Māʾidah",
     "range": "আয়াত ৩ (অংশ)",
+    "categories": [
+      "fozilot"
+    ],
     "ayat": [
       {
         "n": 3,
@@ -294,11 +336,14 @@
     ]
   },
   {
-    "id": "al-an-m",
+    "id": "s6-162",
     "sura": 6,
     "nameBn": "আল-আন'আম",
     "nameEn": "Al-Anʿām",
     "range": "আয়াত ১৬২–১৬৩",
+    "categories": [
+      "nirbachito"
+    ],
     "ayat": [
       {
         "n": 162,
@@ -317,11 +362,14 @@
     ]
   },
   {
-    "id": "al-a-r-f",
+    "id": "s7-56",
     "sura": 7,
     "nameBn": "আল-আ'রাফ",
     "nameEn": "Al-Aʿrāf",
     "range": "আয়াত ৫৬",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 56,
@@ -333,11 +381,14 @@
     ]
   },
   {
-    "id": "al-anf-l",
+    "id": "s8-46",
     "sura": 8,
     "nameBn": "আল-আনফাল",
     "nameEn": "Al-Anfāl",
     "range": "আয়াত ৪৬",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 46,
@@ -349,11 +400,14 @@
     ]
   },
   {
-    "id": "at-tawbah",
+    "id": "s9-119",
     "sura": 9,
     "nameBn": "আত-তাওবাহ",
     "nameEn": "At-Tawbah",
     "range": "আয়াত ১১৯",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 119,
@@ -365,11 +419,14 @@
     ]
   },
   {
-    "id": "y-nus",
+    "id": "s10-57",
     "sura": 10,
     "nameBn": "ইউনুস",
     "nameEn": "Yūnus",
     "range": "আয়াত ৫৭",
+    "categories": [
+      "fozilot"
+    ],
     "ayat": [
       {
         "n": 57,
@@ -381,11 +438,14 @@
     ]
   },
   {
-    "id": "h-d",
+    "id": "s11-112",
     "sura": 11,
     "nameBn": "হুদ",
     "nameEn": "Hūd",
     "range": "আয়াত ১১২",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 112,
@@ -397,11 +457,14 @@
     ]
   },
   {
-    "id": "ibr-h-m",
+    "id": "s14-7",
     "sura": 14,
     "nameBn": "ইবরাহীম",
     "nameEn": "Ibrāhīm",
     "range": "আয়াত ৭",
+    "categories": [
+      "hikmah"
+    ],
     "ayat": [
       {
         "n": 7,
@@ -413,11 +476,14 @@
     ]
   },
   {
-    "id": "an-na-l",
+    "id": "s16-90",
     "sura": 16,
     "nameBn": "আন-নাহল",
     "nameEn": "An-Naḥl",
     "range": "আয়াত ৯০",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 90,
@@ -429,11 +495,14 @@
     ]
   },
   {
-    "id": "al-isr",
+    "id": "s17-23",
     "sura": 17,
     "nameBn": "আল-ইসরা",
     "nameEn": "Al-Isrāʾ",
     "range": "আয়াত ২৩–২৪",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 23,
@@ -452,11 +521,14 @@
     ]
   },
   {
-    "id": "al-kahf",
+    "id": "s18-10",
     "sura": 18,
     "nameBn": "আল-কাহফ",
     "nameEn": "Al-Kahf",
     "range": "আয়াত ১০",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 10,
@@ -468,11 +540,14 @@
     ]
   },
   {
-    "id": "h",
+    "id": "s20-114",
     "sura": 20,
     "nameBn": "ত্বা-হা",
     "nameEn": "Ṭā-Hā",
     "range": "আয়াত ১১৪",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 114,
@@ -484,11 +559,14 @@
     ]
   },
   {
-    "id": "al-anbiy",
+    "id": "s21-87",
     "sura": 21,
     "nameBn": "আল-আম্বিয়া",
     "nameEn": "Al-Anbiyāʾ",
     "range": "আয়াত ৮৭",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 87,
@@ -500,11 +578,14 @@
     ]
   },
   {
-    "id": "al-ajj",
+    "id": "s22-77",
     "sura": 22,
     "nameBn": "আল-হাজ্জ",
     "nameEn": "Al-Ḥajj",
     "range": "আয়াত ৭৭",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 77,
@@ -516,11 +597,14 @@
     ]
   },
   {
-    "id": "al-mu-min-n",
+    "id": "s23-1",
     "sura": 23,
     "nameBn": "আল-মু'মিনূন",
     "nameEn": "Al-Muʾminūn",
     "range": "আয়াত ১–১১",
+    "categories": [
+      "fozilot"
+    ],
     "ayat": [
       {
         "n": 1,
@@ -602,11 +686,14 @@
     ]
   },
   {
-    "id": "an-n-r",
+    "id": "s24-35",
     "sura": 24,
     "nameBn": "আন-নূর",
     "nameEn": "An-Nūr",
     "range": "আয়াত ৩৫",
+    "categories": [
+      "hikmah"
+    ],
     "ayat": [
       {
         "n": 35,
@@ -618,11 +705,14 @@
     ]
   },
   {
-    "id": "al-furq-n",
+    "id": "s25-63",
     "sura": 25,
     "nameBn": "আল-ফুরকান",
     "nameEn": "Al-Furqān",
     "range": "আয়াত ৬৩",
+    "categories": [
+      "hikmah"
+    ],
     "ayat": [
       {
         "n": 63,
@@ -634,11 +724,14 @@
     ]
   },
   {
-    "id": "al-a-z-b",
+    "id": "s33-56",
     "sura": 33,
     "nameBn": "আল-আহযাব",
     "nameEn": "Al-Aḥzāb",
     "range": "আয়াত ৫৬",
+    "categories": [
+      "salam"
+    ],
     "ayat": [
       {
         "n": 56,
@@ -650,11 +743,14 @@
     ]
   },
   {
-    "id": "az-zumar",
+    "id": "s39-53",
     "sura": 39,
     "nameBn": "আয-যুমার",
     "nameEn": "Az-Zumar",
     "range": "আয়াত ৫৩",
+    "categories": [
+      "fozilot"
+    ],
     "ayat": [
       {
         "n": 53,
@@ -666,11 +762,14 @@
     ]
   },
   {
-    "id": "fu-ilat",
+    "id": "s41-30",
     "sura": 41,
     "nameBn": "ফুসসিলাত",
     "nameEn": "Fuṣṣilat",
     "range": "আয়াত ৩০",
+    "categories": [
+      "fozilot"
+    ],
     "ayat": [
       {
         "n": 30,
@@ -682,11 +781,14 @@
     ]
   },
   {
-    "id": "adh-dh-riy-t",
+    "id": "s51-56",
     "sura": 51,
     "nameBn": "আয-যারিয়াত",
     "nameEn": "Adh-Dhāriyāt",
     "range": "আয়াত ৫৬",
+    "categories": [
+      "hikmah"
+    ],
     "ayat": [
       {
         "n": 56,
@@ -698,11 +800,14 @@
     ]
   },
   {
-    "id": "al-ashr",
+    "id": "s59-18",
     "sura": 59,
     "nameBn": "আল-হাশর",
     "nameEn": "Al-Ḥashr",
     "range": "আয়াত ১৮",
+    "categories": [
+      "adesh"
+    ],
     "ayat": [
       {
         "n": 18,
@@ -714,11 +819,14 @@
     ]
   },
   {
-    "id": "al-mulk",
+    "id": "s67-1",
     "sura": 67,
     "nameBn": "আল-মুলক",
     "nameEn": "Al-Mulk",
     "range": "আয়াত ১",
+    "categories": [
+      "fozilot"
+    ],
     "ayat": [
       {
         "n": 1,
@@ -730,11 +838,14 @@
     ]
   },
   {
-    "id": "al-ikhl",
+    "id": "s112-1",
     "sura": 112,
     "nameBn": "আল-ইখলাস",
     "nameEn": "Al-Ikhlāṣ",
     "range": "সম্পূর্ণ সূরা",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 1,
@@ -767,11 +878,14 @@
     ]
   },
   {
-    "id": "al-falaq",
+    "id": "s113-1",
     "sura": 113,
     "nameBn": "আল-ফালাক",
     "nameEn": "Al-Falaq",
     "range": "সম্পূর্ণ সূরা",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 1,
@@ -811,11 +925,14 @@
     ]
   },
   {
-    "id": "an-n-s",
+    "id": "s114-1",
     "sura": 114,
     "nameBn": "আন-নাস",
     "nameEn": "An-Nās",
     "range": "সম্পূর্ণ সূরা",
+    "categories": [
+      "dua"
+    ],
     "ayat": [
       {
         "n": 1,
@@ -862,11 +979,14 @@
     ]
   },
   {
-    "id": "al-a-r",
+    "id": "s103-1",
     "sura": 103,
     "nameBn": "আল-আসর",
     "nameEn": "Al-ʿAṣr",
     "range": "সম্পূর্ণ সূরা",
+    "categories": [
+      "hikmah"
+    ],
     "ayat": [
       {
         "n": 1,
@@ -892,11 +1012,14 @@
     ]
   },
   {
-    "id": "a-ff-t",
+    "id": "s37-109",
     "sura": 37,
     "nameBn": "আস-সাফফাত",
     "nameEn": "Aṣ-Ṣāffāt",
     "range": "আয়াত ১০৯–১১৬",
+    "categories": [
+      "salam"
+    ],
     "ayat": [
       {
         "n": 109,

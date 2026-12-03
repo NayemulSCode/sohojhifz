@@ -1,7 +1,7 @@
 import Ayah from './Ayah.jsx'
 import { PlayIcon, PauseIcon } from './Icons.jsx'
 
-export default function SurahCard({ surah, index, player }) {
+export default function SurahCard({ surah, number, player }) {
   const { sura, nameBn, nameEn, range, ayat } = surah
 
   const isActive =
@@ -16,10 +16,10 @@ export default function SurahCard({ surah, index, player }) {
   }
 
   return (
-    <article className="card" id={`s${index + 1}`}>
+    <article className="card" id={surah.id}>
       <header className="card-head">
         <div className="titles">
-          <span className="num">{String(index + 1).padStart(2, '0')}</span>
+          <span className="num">{String(number).padStart(2, '0')}</span>
           <div>
             <h2 className="surah-bn">{nameBn}</h2>
             <span className="surah-en">{nameEn}</span>
