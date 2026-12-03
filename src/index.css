@@ -153,6 +153,36 @@ body {
 }
 .reciter-row select:focus { outline: 2px solid var(--gold-soft); outline-offset: 2px; }
 
+/* ---------- Marks guide ---------- */
+.marks-guide {
+  max-width: 640px; margin: 30px auto 0;
+  border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2);
+  overflow: hidden;
+}
+.marks-guide > summary {
+  list-style: none; cursor: pointer; padding: 14px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  color: var(--emerald); font-weight: 600; font-size: 15.5px;
+}
+.marks-guide > summary::-webkit-details-marker { display: none; }
+.mg-caret { color: var(--gold); transition: transform .2s; font-size: 18px; }
+.marks-guide[open] .mg-caret { transform: rotate(180deg); }
+.mg-body { padding: 4px 20px 18px; border-top: 1px solid var(--rule); }
+.mg-body ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
+.mg-body li { display: flex; align-items: flex-start; gap: 14px; }
+.mg-sym {
+  flex: 0 0 64px; text-align: center; font-family: 'Amiri', 'Noto Serif Bengali', serif;
+  font-size: 18px; color: var(--gold); background: var(--uccaron-bg);
+  border: 1px solid var(--gold-soft); border-radius: 8px; padding: 6px 4px; line-height: 1.3;
+}
+.mg-text { display: flex; flex-direction: column; gap: 2px; }
+.mg-text b { color: var(--emerald); font-size: 14.5px; }
+.mg-text span { color: var(--ink-soft); font-size: 14px; line-height: 1.55; }
+.mg-note {
+  margin: 16px 0 0; padding-top: 12px; border-top: 1px dashed var(--rule);
+  font-family: 'Hind Siliguri', sans-serif; font-size: 12.5px; color: var(--ink-soft);
+}
+
 /* ---------- Category filter ---------- */
 .cat-filter {
   display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;

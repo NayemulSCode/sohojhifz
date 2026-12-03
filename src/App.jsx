@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { surahs } from './data/index.js'
 import { useAudioPlayer } from './hooks/useAudioPlayer.js'
 import Hero from './components/Hero.jsx'
+import MarksGuide from './components/MarksGuide.jsx'
 import CategoryFilter from './components/CategoryFilter.jsx'
 import TableOfContents from './components/TableOfContents.jsx'
 import SurahCard from './components/SurahCard.jsx'
@@ -37,6 +38,8 @@ export default function App() {
       <ThemeToggle />
 
       <Hero reciter={player.reciter} onReciterChange={player.setReciter} />
+
+      <MarksGuide />
 
       <CategoryFilter active={filter} onChange={(f) => { setFilter(f); player.stop() }} counts={counts} />
 
