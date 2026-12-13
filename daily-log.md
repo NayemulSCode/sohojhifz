@@ -27,6 +27,9 @@ anything to remember. This is the "update it day by day" file.
   Added Open Graph meta so shared links show the name and description.
 - Brand: app icon (gold 8-point star with an open book on emerald), favicon,
   home-screen icons + web manifest, and a 1200×630 share image ("সহজ হিফয" with اقْرَأْ).
+- **হিজরি তারিখ** in the hero (Bangla + Arabic + Gregorian), following the BD moon-sighting
+  committee via `src/data/hijri.json` (1 Rajab 1448 = 2026-12-11). **Monthly:** add the
+  new month's start date when it is announced (next: Sha'ban 1448).
 
 ---
 

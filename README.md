@@ -87,6 +87,20 @@ under a category). URLs: `#/path/<id>/0` intro, `/1…n` steps, `/end` closing
 screen — shareable, and they work on any static host. Each path gets an entry
 card on the home page automatically.
 
+## হিজরি তারিখ (monthly update)
+
+The hero shows today's Hijri date (Bangla + Arabic) with the Gregorian date.
+It follows **Bangladesh's national moon-sighting committee**, from
+`src/data/hijri.json`. When a new month is announced, add one line:
+
+```json
+{ "year": 1448, "month": 8, "start": "2027-01-10" }
+```
+
+`month` is 1–12 (৭ = রজব, ৮ = শাবান, ৯ = রমজান …) and `start` is the Gregorian
+date counted as day 1. Until the line is added, the site shows an estimate
+(Umm al-Qura shifted by the last known Bangladesh offset) and says so.
+
 ## Icon & share image
 
 `public/` holds the favicon (`favicon.svg`, `favicon-32.png`), home-screen icons

@@ -1,10 +1,12 @@
 import { Ornament } from './Icons.jsx'
 import { THEMES } from '../data/index.js'
 import ReciterPicker from './ReciterPicker.jsx'
+import HijriDate from './HijriDate.jsx'
 
 export default function Hero({ reciter, onReciterChange }) {
   return (
     <section className="hero">
+      <HijriDate />
       <Ornament className="ornament" />
       <div className="bismillah" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
       <h1>সহজ হিফয</h1>
