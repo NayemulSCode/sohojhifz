@@ -87,6 +87,14 @@ under a category). URLs: `#/path/<id>/0` intro, `/1…n` steps, `/end` closing
 screen — shareable, and they work on any static host. Each path gets an entry
 card on the home page automatically.
 
+## Icon & share image
+
+`public/` holds the favicon (`favicon.svg`, `favicon-32.png`), home-screen icons
+(`icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`),
+`manifest.webmanifest` (so the site can be added to a phone's home screen) and
+`og-image.png` (1200×630 share card). Their sources are in `brand-src/`
+(`icon.svg`, `og.html` — render `og.html` at 1200×630 with the app's fonts).
+
 ## Project layout
 
 ```

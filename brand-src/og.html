@@ -1,0 +1,41 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8">
+<link rel="stylesheet" href="node_modules/@fontsource/noto-serif-bengali/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/noto-serif-bengali/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/hind-siliguri/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/amiri/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/cormorant-garamond/500-italic.css">
+<style>
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1200px;height:630px;overflow:hidden}
+  body{position:relative;background:linear-gradient(125deg,#08332A 0%,#0E5A48 62%,#0B4638 100%);color:#FBF5E6;font-family:'Noto Serif Bengali',serif}
+  .frame{position:absolute;inset:22px;border:1px solid rgba(198,162,76,.38);border-radius:22px}
+  .copy{position:absolute;left:84px;top:92px;width:640px}
+  .eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:30px;color:#D8B55E;letter-spacing:1px}
+  h1{font-weight:700;font-size:132px;line-height:1.12;margin-top:4px;color:#FBF5E6}
+  .sub{font-weight:500;font-size:33px;line-height:1.5;color:#E8DDBF;margin-top:14px}
+  .pills{display:flex;gap:12px;margin-top:30px}
+  .pills span{font-family:'Hind Siliguri',sans-serif;font-weight:500;font-size:24px;padding:6px 18px;border-radius:30px;border:1.5px solid rgba(216,181,94,.7);color:#EAD9AE}
+  .url{position:absolute;left:84px;bottom:58px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:30px;color:#D8B55E}
+  .star{position:absolute;right:58px;top:95px;width:440px;height:440px}
+  .iqra{position:absolute;right:58px;top:95px;width:440px;height:440px;display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-weight:700;font-size:96px;color:#F0DCA0;direction:rtl;padding-bottom:18px}
+</style></head><body>
+<div class="frame"></div>
+<svg class="star" viewBox="-220 -220 440 440">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6CB7E"/><stop offset="1" stop-color="#A47A17"/></linearGradient></defs>
+  <g fill="none" stroke="url(#g)" stroke-width="3">
+    <rect x="-150" y="-150" width="300" height="300"/>
+    <rect x="-150" y="-150" width="300" height="300" transform="rotate(45)"/>
+    <rect x="-118" y="-118" width="236" height="236" opacity=".45"/>
+    <rect x="-118" y="-118" width="236" height="236" transform="rotate(45)" opacity=".45"/>
+  </g>
+  <circle r="122" fill="rgba(6,40,32,.55)" stroke="#D8B55E" stroke-width="2.5"/>
+</svg>
+<div class="iqra">اقْرَأْ</div>
+<div class="copy">
+  <div class="eyebrow">Sohoj Hifz</div>
+  <h1>সহজ হিফয</h1>
+  <p class="sub">কুরআনের নির্বাচিত দোয়া, আয়াত ও ঘটনা —<br>সহজে মুখস্থ করার জন্য</p>
+  <div class="pills"><span>আরবি</span><span>উচ্চারণ</span><span>অর্থ</span><span>তিলাওয়াত</span></div>
+</div>
+<div class="url">sohojhifz.vercel.app</div>
+</body></html>

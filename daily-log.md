@@ -25,6 +25,8 @@ anything to remember. This is the "update it day by day" file.
   11 new ayat. Now 72 passages / 163 ayat, 3 paths.
 - **Live on Vercel:** https://sohojhifz.vercel.app (auto-deploys from `master`).
   Added Open Graph meta so shared links show the name and description.
+- Brand: app icon (gold 8-point star with an open book on emerald), favicon,
+  home-screen icons + web manifest, and a 1200×630 share image ("সহজ হিফয" with اقْرَأْ).
 
 ---
 
