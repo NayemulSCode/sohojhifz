@@ -24,7 +24,11 @@ marks. This is the convention to follow when adding or correcting verses.
 
 Long madd is **derived from the Arabic**, not guessed: wherever the authoritative
 Uthmani text carries the maddah sign `ٓ` (U+0653) over a madd letter, that spot
-gets `––`. Everything else that is a long vowel gets a single `–`. A helper to
+gets `––`. Everything else that is a long vowel gets a single `–`.
+
+**Exception — madd badal:** a word-initial alif-madda that is only hamza + alif
+(e.g. `ٱلۡأٓخِرَة`, `ءَامَنُوا`) is 2 counts, so it gets a single `–` even if the
+Uthmani text shows a maddah sign there (e.g. `আ–খিরাতি`). A helper to
 list maddah positions for any verse:
 
 ```python
@@ -37,7 +41,8 @@ print([w for w in t.split() if 'ٓ' in w])   # -> ['ٱلضَّآلِّينَ']
 
 ## Marking progress
 
-**✅ All 85 ayāt are now fully marked** (completed 2026-12-03), in four batches:
+**✅ All ayāt are fully marked.** Original 85 completed 2026-12-03 in four batches;
+the Qiyāmah / Jannah / Jahannam set (33 ayāt) was added fully marked on 2026-12-13:
 - **Batch 0:** As-Saffat 109–116
 - **Batch 1:** Al-Fātiḥah, Al-Ikhlāṣ, Al-Falaq, An-Nās, Al-ʿAṣr
 - **Batch 2:** Ayat al-Kursī, Baqarah 152 & 284, Aʿrāf 56, Tawbah 119, Hūd 112,
@@ -46,6 +51,8 @@ print([w for w in t.split() if 'ٓ' in w])   # -> ['ٱلضَّآلِّينَ']
 - **Batch 3:** Baqarah 21/25/286/153-156, Āl ʿImrān 102/103/159, Nisāʾ 36/58,
   Māʾidah 3/8, Anʿām 162-163, Anfāl 46, Yūnus 57, Naḥl 90, Isrāʾ 23-24, Kahf 10,
   Muʾminūn 1-11, Nūr 35, Aḥzāb 56, Ḥashr 18, Fatḥ 29
+- **Batch 4:** Baqarah 201, Āl ʿImrān 133, Furqān 65-66, Raḥmān 46, Taḥrīm 6,
+  ʿAbasa 34-37, Fajr 27-30, Az-Zalzalah (full), Al-Qāriʿah (full)
 
 Keep the same scheme when adding new verses. `––` is always placed from the
 authoritative maddah sign; a quick coverage check: no `uccaron` should be left

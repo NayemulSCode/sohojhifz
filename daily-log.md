@@ -5,6 +5,16 @@ anything to remember. This is the "update it day by day" file.
 
 ---
 
+## 2026-12-13 — কিয়ামত · জান্নাত · জাহান্নাম
+- New categories **কিয়ামত, জান্নাত, জাহান্নাম** with filter chips.
+- Added 9 passages / 33 ayat, all with verified Arabic + full tajwid marks:
+  Az-Zalzalah, Al-Qāriʿah (full), ʿAbasa 34-37 (কিয়ামত); Fajr 27-30, Āl ʿImrān 133,
+  Raḥmān 46 (জান্নাত); Taḥrīm 6, Baqarah 201, Furqān 65-66 (জাহান্নাম; last two also দোয়া).
+- Also tagged Baqarah 25 & Fuṣṣilat 30 → জান্নাত, Baqarah 284 & Ḥashr 18 → কিয়ামত.
+- Now 51 passages / 118 ayat.
+
+---
+
 ## 2026-12-03 (later) — Named + categorised
 - Named the project **সহজ হিফয · Sohoj Hifz** (for Bangla speakers). Rebranded
   hero, tagline, title, package, README. Repo: NayemulSCode/sohojhifz.

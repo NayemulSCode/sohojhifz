@@ -30,6 +30,9 @@ export const CATEGORIES = [
   { slug: 'roza', bn: 'রোজা', en: 'Fasting' },
   { slug: 'fozilot', bn: 'ফযিলত', en: 'Virtue' },
   { slug: 'hikmah', bn: 'হিকমা ও জ্ঞান', en: 'Wisdom' },
+  { slug: 'kiyamot', bn: 'কিয়ামত', en: 'Day of Judgement' },
+  { slug: 'jannat', bn: 'জান্নাত', en: 'Paradise' },
+  { slug: 'jahannam', bn: 'জাহান্নাম', en: 'Hellfire' },
   { slug: 'ghotona', bn: 'ঘটনা', en: 'Events' },
   { slug: 'nirbachito', bn: 'নির্বাচিত', en: 'Selected' },
 ]
