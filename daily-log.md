@@ -15,8 +15,11 @@ anything to remember. This is the "update it day by day" file.
 - Now 54 passages / 138 ayat.
 - New category **জীবনের উদ্দেশ্য** (first chip): Ṭūr 35-36, Āl ʿImrān 190-191 & 185,
   Muʾminūn 115, Mulk 2 (added to the Mulk card), Ḥadīd 20, ʿAnkabūt 69, Raʿd 28;
-  Dhāriyāt 56 also tagged. These are the 9 steps of the planned seeker's path.
-- Now 61 passages / 148 ayat. **Next:** build the ধাপে ধাপে পথ section.
+  Dhāriyāt 56 also tagged. These are the 9 steps of the seeker's path.
+- Now 61 passages / 148 ayat.
+- Built the **ধাপে ধাপে পথ** section: first path "আমি কেন এখানে?" (9 steps, Ṭūr 35 →
+  Raʿd 28). One step per screen, progress bar, reflection notes saved locally,
+  resume from last step, closing screen lists your notes. Data: `src/data/paths.json`.
 
 ---
 

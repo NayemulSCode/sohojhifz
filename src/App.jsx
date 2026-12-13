@@ -9,10 +9,16 @@ import SurahCard from './components/SurahCard.jsx'
 import Player from './components/Player.jsx'
 import Footer from './components/Footer.jsx'
 import ThemeToggle from './components/ThemeToggle.jsx'
+import PathEntry from './components/PathEntry.jsx'
+import PathView from './components/PathView.jsx'
+import PATHS from './data/paths.json'
+import { useHashRoute } from './hooks/useHashRoute.js'
 
 export default function App() {
   const player = useAudioPlayer()
   const [filter, setFilter] = useState('all')
+  const route = useHashRoute()
+  const activePath = route && PATHS.find((p) => p.id === route.id)
 
   // Esc stops playback
   useEffect(() => {
@@ -33,11 +39,26 @@ export default function App() {
     ? items
     : items.filter(({ s }) => (s.categories || []).includes(filter))
 
+  // returning from a path to the main list: stop its audio
+  useEffect(() => { if (!activePath) player.stop() }, [!!activePath]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (activePath) {
+    return (
+      <div className="wrap path-wrap">
+        <ThemeToggle />
+        <PathView path={activePath} step={route.step} player={player} />
+        <Player player={player} />
+      </div>
+    )
+  }
+
   return (
     <div className="wrap">
       <ThemeToggle />
 
       <Hero reciter={player.reciter} onReciterChange={player.setReciter} />
+
+      {PATHS.map((p) => <PathEntry key={p.id} path={p} />)}
 
       <MarksGuide player={player} />
 

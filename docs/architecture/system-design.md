@@ -79,6 +79,9 @@ Rendering order = array order. Audio for an ayah = `(sura, n)` → everyayah URL
 - **Switch reciter:** restarts the current ayah with the new voice, keeping the
   queue.
 - **Theme:** `data-theme` on `<html>`, remembered in `localStorage`.
+- **Guided paths:** `src/data/paths.json` defines ordered steps that reference
+  ayat in `surahs.json`. A tiny hash router (`#/path/<id>/<step>`) swaps the main
+  list for `PathView`; notes and last step live in `localStorage` only.
 
 ## 6. Risks / things to revisit
 

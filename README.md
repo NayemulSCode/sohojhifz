@@ -59,6 +59,32 @@ Then `npm run build` (or just keep `npm run dev` running — it hot-reloads).
 
 After each working session, jot a line in **`daily-log.md`**.
 
+## ধাপে ধাপে পথ (guided paths)
+
+A path is an ordered reading journey, separate from categories. Each step opens
+with a question, shows the verse(s) that answer it, asks an open reflection
+question (with a notes box saved only in the viewer's browser), then a one-line
+bridge to the next question. Paths live in **`src/data/paths.json`**:
+
+```jsonc
+{
+  "id": "keno-ekhane",                 // used in the URL: #/path/keno-ekhane/<step>
+  "title": "ধাপে ধাপে: আমি কেন এখানে?",
+  "short": "আমি কেন এখানে?",
+  "subtitle": "…", "intro": "…", "outro": "…",
+  "steps": [
+    { "q": "আমি কি এমনি এমনি এসেছি?",
+      "refs": [{ "sura": 52, "ayah": 35 }, { "sura": 52, "ayah": 36 }],
+      "reflect": "…", "bridge": "যদি স্রষ্টা থাকেন, তাঁর চিহ্ন কোথায়?" }
+  ]
+}
+```
+
+Every `refs` ayah must already exist in `surahs.json` (add it there first, e.g.
+under a category). URLs: `#/path/<id>/0` intro, `/1…n` steps, `/end` closing
+screen — shareable, and they work on any static host. Each path gets an entry
+card on the home page automatically.
+
 ## Project layout
 
 ```
