@@ -20,6 +20,9 @@ anything to remember. This is the "update it day by day" file.
 - Built the **ধাপে ধাপে পথ** section: first path "আমি কেন এখানে?" (9 steps, Ṭūr 35 →
   Raʿd 28). One step per screen, progress bar, reflection notes saved locally,
   resume from last step, closing screen lists your notes. Data: `src/data/paths.json`.
+- Two more paths: **দুঃখে সান্ত্বনা** (8 steps: Baqarah 186 → Raʿd 28) and **ক্ষমার আশা**
+  (8 steps: Zumar 53 → Hūd 90). New categories **সান্ত্বনা** and **তওবা ও ক্ষমা**;
+  11 new ayat. Now 72 passages / 163 ayat, 3 paths.
 
 ---
 

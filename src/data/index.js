@@ -25,6 +25,8 @@ export const totalAyat = surahs.reduce((sum, s) => sum + s.ayat.length, 0)
 // Add a verse to a category by putting its slug in that entry's `categories`.
 export const CATEGORIES = [
   { slug: 'uddeshyo', bn: 'জীবনের উদ্দেশ্য', en: 'Purpose of life' },
+  { slug: 'santona', bn: 'সান্ত্বনা', en: 'Comfort' },
+  { slug: 'tawba', bn: 'তওবা ও ক্ষমা', en: 'Repentance' },
   { slug: 'dua', bn: 'দোয়া', en: "Du'ā" },
   { slug: 'salam', bn: 'সালাম', en: 'Salām' },
   { slug: 'adesh', bn: 'আদেশ-নিষেধ', en: 'Commands' },

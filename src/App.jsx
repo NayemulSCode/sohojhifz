@@ -58,7 +58,12 @@ export default function App() {
 
       <Hero reciter={player.reciter} onReciterChange={player.setReciter} />
 
-      {PATHS.map((p) => <PathEntry key={p.id} path={p} />)}
+      <section className="path-list" aria-labelledby="path-list-h">
+        <h2 className="path-list-h" id="path-list-h">ধাপে ধাপে পড়ো</h2>
+        <div className="path-grid">
+          {PATHS.map((p) => <PathEntry key={p.id} path={p} />)}
+        </div>
+      </section>
 
       <MarksGuide player={player} />
 

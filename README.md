@@ -2,7 +2,7 @@
 
 A static **Vite + React** web app for Bangla speakers: curated Qur'anic
 **du'ās, ayāt and events that are easy to memorize**, grouped by topic
-(জীবনের উদ্দেশ্য · দোয়া · সালাম · আদেশ-নিষেধ · রোজা · ফযিলত · হিকমা ও জ্ঞান · কিয়ামত · জান্নাত · জাহান্নাম · ঘটনা · নির্বাচিত).
+(জীবনের উদ্দেশ্য · সান্ত্বনা · তওবা ও ক্ষমা · দোয়া · সালাম · আদেশ-নিষেধ · রোজা · ফযিলত · হিকমা ও জ্ঞান · কিয়ামত · জান্নাত · জাহান্নাম · ঘটনা · নির্বাচিত).
 Each entry shows **Arabic (Uthmani) · বাংলা উচ্চারণ · বাংলা অর্থ · English · recitation**.
 No backend — all content is static and audio streams from a public CDN.
 
@@ -30,7 +30,7 @@ Almost everything you'll touch lives in **`src/data/surahs.json`**.
   "nameBn": "আন-নাবা",
   "nameEn": "An-Nabaʾ",
   "range": "আয়াত ১–৫",
-  "categories": ["ghotona"],           // one or more: uddeshyo, dua, salam, adesh, roza, fozilot,
+  "categories": ["ghotona"],           // one or more: uddeshyo, santona, tawba, dua, salam, adesh, roza, fozilot,
                                         //   hikmah, kiyamot, jannat, jahannam, ghotona, nirbachito
   "ayat": [
     {

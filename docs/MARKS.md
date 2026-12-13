@@ -28,7 +28,11 @@ gets `––`. Everything else that is a long vowel gets a single `–`.
 
 **Exception — madd badal:** a word-initial alif-madda that is only hamza + alif
 (e.g. `ٱلۡأٓخِرَة`, `ءَامَنُوا`) is 2 counts, so it gets a single `–` even if the
-Uthmani text shows a maddah sign there (e.g. `আ–খিরাতি`). A helper to
+Uthmani text shows a maddah sign there (e.g. `আ–খিরাতি`).
+
+**Exception — verse-end maddah:** a maddah on the last word of an ayah (e.g.
+`فَتَرۡضَىٰٓ` 93:5) only applies when joined to the next ayah. Since each ayah is
+read and played on its own here, it gets a single `–` (e.g. `ফাতারদা–`). A helper to
 list maddah positions for any verse:
 
 ```python
@@ -56,6 +60,8 @@ the Qiyāmah / Jannah / Jahannam set (33 ayāt) was added fully marked on 2026-1
   An-Nabaʾ 31-36, Al-Infiṭār 1-5, Al-Humazah (full)
 - **Batch 5 (জীবনের উদ্দেশ্য):** Ṭūr 35-36, Āl ʿImrān 185 & 190-191, Muʾminūn 115,
   Mulk 2, Ḥadīd 20, ʿAnkabūt 69, Raʿd 28
+- **Batch 6 (সান্ত্বনা / তওবা):** Baqarah 186, Inshirāḥ 5-6, Ḍuḥā 3-5, Ṭalāq 3, Ḥijr 49-50,
+  Āl ʿImrān 135, Ghāfir 60, Furqān 70, Nisāʾ 110, Aʿrāf 23, Hūd 90
 
 Keep the same scheme when adding new verses. `––` is always placed from the
 authoritative maddah sign; a quick coverage check: no `uccaron` should be left
