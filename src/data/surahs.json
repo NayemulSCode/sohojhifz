@@ -772,6 +772,46 @@
     ]
   },
   {
+    "id": "s20-25",
+    "sura": 20,
+    "nameBn": "ত্বা-হা",
+    "nameEn": "Ṭā-Hā",
+    "range": "আয়াত ২৫–২৮",
+    "categories": [
+      "dua"
+    ],
+    "ayat": [
+      {
+        "n": 25,
+        "arabic": "قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي",
+        "uccaron": "কা–লা রাব্বিশরাহ লী সাদরী।",
+        "ortho": "মূসা (আ.) বললেন, 'হে আমার রব! আমার বুক প্রশস্ত করে দাও,",
+        "english": "(Musa) said, “My Lord, expand for me my chest,"
+      },
+      {
+        "n": 26,
+        "arabic": "وَيَسِّرۡ لِيٓ أَمۡرِي",
+        "uccaron": "ওয়া ইয়াসসির লী–– আমরী।",
+        "ortho": "আর আমার কাজ আমার জন্য সহজ করে দাও,",
+        "english": "and ease for me my task,"
+      },
+      {
+        "n": 27,
+        "arabic": "وَٱحۡلُلۡ عُقۡدَةࣰ مِّن لِّسَانِي",
+        "uccaron": "ওয়াহলুল ‘উকদাতাম মিল লিসা–নী।",
+        "ortho": "আর আমার জিহ্বার জড়তা দূর করে দাও,",
+        "english": "and untie the knot from my tongue,"
+      },
+      {
+        "n": 28,
+        "arabic": "يَفۡقَهُواْ قَوۡلِي",
+        "uccaron": "ইয়াফকাহূ কাওলী।",
+        "ortho": "যাতে তারা আমার কথা বুঝতে পারে।'",
+        "english": "so that they may understand my speech.”"
+      }
+    ]
+  },
+  {
     "id": "s20-114",
     "sura": 20,
     "nameBn": "ত্বা-হা",
