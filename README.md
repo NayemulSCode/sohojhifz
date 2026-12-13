@@ -109,14 +109,29 @@ date counted as day 1. Until the line is added, the site shows an estimate
 `og-image.png` (1200×630 share card). Their sources are in `brand-src/`
 (`icon.svg`, `og.html` — render `og.html` at 1200×630 with the app's fonts).
 
+## Screens and links
+
+| Link | Screen |
+|---|---|
+| `#/` | হোম: হিজরি তারিখ, আজকের আয়াত, পথ, বিষয় |
+| `#/ayat`, `#/ayat/<topic>` | সব আয়াত, খোঁজা আর বিষয়-ফিল্টার সহ |
+| `#/a/s2-255` | আয়াতের তালিকায় নির্দিষ্ট অংশে সরাসরি (পুরোনো `#s2-255` লিংকও চলে) |
+| `#/paths`, `#/path/<id>/<step>` | ধাপে ধাপে পথ |
+
+ফোনে নিচে ট্যাব বার, বড় স্ক্রিনে উপরে মেনু। "সেটিংস" থেকে আরবি ও বাংলা লেখার
+আকার, কোন স্তর (উচ্চারণ / অর্থ / English) দেখাবে আর ক্বারী বদলানো যায়; পছন্দগুলো
+ব্রাউজারে মনে থাকে।
+
 ## Project layout
 
 ```
 src/
   data/      surahs.json (content) · reciters.js · index.js (loader + themes)
   lib/       audio.js (everyayah URL builder)
-  hooks/     useAudioPlayer.js (one <audio>, queue, reciter)
-  components/ Hero · TableOfContents · SurahCard · Ayah · Player · Footer · ThemeToggle · Icons
+  hooks/     useAudioPlayer.js (one <audio>, queue, reciter) · useHashRoute.js · usePrefs.js
+  views/     HomeView · AyatView (search + topic chips) · PathsView
+  components/ AppBar · BottomNav · Sheet · SettingsPanel · SurahCard · Ayah · Player ·
+             VerseOfDay · HijriDate · PathEntry · PathView · MarksGuide · Footer · ThemeToggle · Icons
   index.css  the design system (tokens, light/dark, print)
 docs/
   architecture/ system-design.md · ADR-0001-vite-react-static.md

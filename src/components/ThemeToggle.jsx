@@ -25,7 +25,7 @@ export default function ThemeToggle() {
   return (
     <button
       type="button"
-      className="theme-toggle"
+      className="icon-btn"
       onClick={() => setTheme(next)}
       aria-label={next === 'dark' ? 'ডার্ক মোড চালু করুন' : 'লাইট মোড চালু করুন'}
       title={next === 'dark' ? 'ডার্ক মোড' : 'লাইট মোড'}

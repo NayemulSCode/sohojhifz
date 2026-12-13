@@ -33,7 +33,7 @@ shipped with the app, and audio is streamed from a public CDN.
    src/data/reciters.js│   └──────────────────────┘   │
                        │        │ props               │
                        │   ┌────▼───────────────────┐ │
-                       │   │ Hero · TOC · SurahCard  │ │
+                       │   │ Views · SurahCard · Path│ │
                        │   │ Ayah · Player · Footer  │ │
                        │   └────┬───────────────────┘ │
                        │   ┌────▼───────────┐          │

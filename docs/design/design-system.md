@@ -51,13 +51,24 @@ information, not decoration.
 
 ## Components
 
-- **Hero** — star ornament, bismillah, title, reciter picker, theme chips.
-- **TableOfContents** — dotted-rule grid, jump links.
-- **SurahCard** — emerald gradient header (number roundel, BN/EN name, range,
-  "সব শুনুন"), then the ayah stack.
-- **Ayah** — the four layers + a gold circular play button.
-- **Player** — fixed bottom pill: play/pause, current surah + ayah, close.
-- **ThemeToggle** — fixed top-right sun/moon.
+- **AppBar** — sticky, translucent; logo + name, top tabs on wide screens,
+  settings and sun/moon buttons.
+- **BottomNav** — phone tab bar (হোম · আয়াত · ধাপে ধাপে · সেটিংস), ≤760px only.
+- **Sheet** — native `<dialog>`; bottom sheet on phones, centred panel on desktop.
+  Holds **SettingsPanel** (Arabic / Bangla text size, layer toggles, reciter) and
+  the **MarksGuide**.
+- **Home** — Hijri date strip, short intro with two actions, **VerseOfDay**
+  (same ayah for everyone on a date), path cards, topic tiles.
+- **AyatView** — sticky search + one-row scrolling topic chips (wrapping on
+  desktop), then the cards.
+- **SurahCard** — light header (number tile, BN/EN name, range, "সব শুনুন"),
+  then the ayah stack.
+- **Ayah** — a small "আয়াত N" row with the play button, full-width Arabic, then
+  the three reading layers.
+- **Player** — floating bar; sits above the tab bar on phones.
+
+Reading sizes come from `usePrefs`: `data-ar` / `data-tx` on `<html>` set
+`--ar-size` / `--tx-size`; `data-hide` hides layers.
 
 ## Motion
 

@@ -1,26 +1,22 @@
 import { PlayIcon, PauseIcon, SpinIcon } from './Icons.jsx'
 
-export default function Ayah({ sura, surahName, ayah, player }) {
-  const isCurrent =
-    player.current &&
-    player.current.sura === sura &&
-    player.current.ayah === ayah.n
+const toBn = (n) => String(n).replace(/[0-9]/g, (d) => '০১২৩৪৫৬৭৮৯'[+d])
+const toAr = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d])
 
+export default function Ayah({ sura, surahName, ayah, player }) {
+  const isCurrent = player.current && player.current.sura === sura && player.current.ayah === ayah.n
   const state = isCurrent ? player.status : 'idle'
   const playing = state === 'playing'
   const loading = state === 'loading'
   const error = state === 'error'
 
-  const cls = [
-    'play',
-    playing && 'is-playing',
-    loading && 'is-loading',
-    error && 'is-error',
-  ].filter(Boolean).join(' ')
+  const cls = ['play', playing && 'is-playing', loading && 'is-loading', error && 'is-error']
+    .filter(Boolean).join(' ')
 
   return (
     <div className={'ayah' + (isCurrent ? ' is-current' : '')}>
-      <div className="ayah-top">
+      <div className="ayah-bar">
+        <span className="ayah-no">আয়াত {toBn(ayah.n)}</span>
         <button
           type="button"
           className={cls}
@@ -30,11 +26,12 @@ export default function Ayah({ sura, surahName, ayah, player }) {
         >
           {loading ? <SpinIcon /> : playing ? <PauseIcon /> : <PlayIcon />}
         </button>
-        <div className="arabic" dir="rtl" lang="ar">
-          {ayah.arabic}
-          <span className="ayah-mark">{ayah.n}</span>
-        </div>
       </div>
+
+      <p className="arabic" dir="rtl" lang="ar">
+        {ayah.arabic}
+        <span className="ayah-mark">{toAr(ayah.n)}</span>
+      </p>
 
       <div className="layer uccaron">
         <span className="tag">উচ্চারণ</span>
@@ -47,7 +44,7 @@ export default function Ayah({ sura, surahName, ayah, player }) {
       </div>
 
       {ayah.english ? (
-        <div className="layer english">
+        <div className="layer english" lang="en">
           <span className="tag">English</span>
           <p>{ayah.english}</p>
         </div>

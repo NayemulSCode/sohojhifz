@@ -1,86 +1,80 @@
-import { useEffect, useMemo, useState } from 'react'
-import { surahs } from './data/index.js'
+import { useEffect, useRef, useState } from 'react'
 import { useAudioPlayer } from './hooks/useAudioPlayer.js'
-import Hero from './components/Hero.jsx'
-import MarksGuide from './components/MarksGuide.jsx'
-import CategoryFilter from './components/CategoryFilter.jsx'
-import TableOfContents from './components/TableOfContents.jsx'
-import SurahCard from './components/SurahCard.jsx'
-import Player from './components/Player.jsx'
-import Footer from './components/Footer.jsx'
-import ThemeToggle from './components/ThemeToggle.jsx'
-import PathEntry from './components/PathEntry.jsx'
-import PathView from './components/PathView.jsx'
-import PATHS from './data/paths.json'
 import { useHashRoute } from './hooks/useHashRoute.js'
+import { usePrefs } from './hooks/usePrefs.js'
+import PATHS from './data/paths.json'
+import AppBar from './components/AppBar.jsx'
+import BottomNav from './components/BottomNav.jsx'
+import Sheet from './components/Sheet.jsx'
+import SettingsPanel from './components/SettingsPanel.jsx'
+import MarksGuide from './components/MarksGuide.jsx'
+import Player from './components/Player.jsx'
+import PathView from './components/PathView.jsx'
+import HomeView from './views/HomeView.jsx'
+import AyatView from './views/AyatView.jsx'
+import PathsView from './views/PathsView.jsx'
 
 export default function App() {
   const player = useAudioPlayer()
-  const [filter, setFilter] = useState('all')
   const route = useHashRoute()
-  const activePath = route && PATHS.find((p) => p.id === route.id)
+  const { prefs, update, toggleLayer } = usePrefs()
+  const [sheet, setSheet] = useState(null) // 'settings' | 'marks' | null
 
-  // Esc stops playback
+  const activePath = route.view === 'path' ? PATHS.find((p) => p.id === route.id) : null
+  const view = route.view === 'path' && !activePath ? 'paths' : route.view
+
+  // Esc stops playback (when no sheet is open; the dialog handles its own Esc)
   useEffect(() => {
-    const onKey = (e) => { if (e.key === 'Escape') player.stop() }
+    const onKey = (e) => { if (e.key === 'Escape' && !sheet) player.stop() }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [player])
+  }, [player, sheet])
 
-  const counts = useMemo(() => {
-    const c = {}
-    surahs.forEach((s) => (s.categories || []).forEach((cat) => { c[cat] = (c[cat] || 0) + 1 }))
-    return c
-  }, [])
+  // Switching screens: stop audio and start at the top (unless deep-linking to a passage)
+  const prevView = useRef(view)
+  useEffect(() => {
+    if (prevView.current !== view) {
+      player.stop()
+      if (!route.focus) window.scrollTo({ top: 0, behavior: 'instant' })
+    }
+    prevView.current = view
+  }, [view]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  // keep each entry's stable number (position in the full list) for the badge
-  const items = useMemo(() => surahs.map((s, i) => ({ s, n: i + 1 })), [])
-  const visible = filter === 'all'
-    ? items
-    : items.filter(({ s }) => (s.categories || []).includes(filter))
+  // A category change in the list also returns to the top
+  const prevCat = useRef(route.cat)
+  useEffect(() => {
+    if (view === 'ayat' && prevCat.current !== route.cat && !route.focus) window.scrollTo({ top: 0, behavior: 'instant' })
+    prevCat.current = route.cat
+  }, [route.cat, view, route.focus])
 
-  // returning from a path to the main list: stop its audio
-  useEffect(() => { if (!activePath) player.stop() }, [!!activePath]) // eslint-disable-line react-hooks/exhaustive-deps
-
-  if (activePath) {
-    return (
-      <div className="wrap path-wrap">
-        <ThemeToggle />
-        <PathView path={activePath} step={route.step} player={player} />
-        <Player player={player} />
-      </div>
-    )
-  }
+  const openMarks = () => setSheet('marks')
+  const openSettings = () => setSheet('settings')
 
   return (
-    <div className="wrap">
-      <ThemeToggle />
+    <div className={'app view-' + view + (player.current ? ' has-player' : '')}>
+      <a className="skip" href="#main">মূল অংশে যান</a>
+      <AppBar route={route} onSettings={openSettings} />
 
-      <Hero reciter={player.reciter} onReciterChange={player.setReciter} />
+      <main id="main" className="main">
+        {view === 'home' && <HomeView player={player} onOpenMarks={openMarks} />}
+        {view === 'ayat' && <AyatView route={route} player={player} onOpenMarks={openMarks} />}
+        {view === 'paths' && <PathsView />}
+        {view === 'path' && <PathView path={activePath} step={route.step} player={player} />}
+      </main>
 
-      <section className="path-list" aria-labelledby="path-list-h">
-        <h2 className="path-list-h" id="path-list-h">ধাপে ধাপে পড়ো</h2>
-        <div className="path-grid">
-          {PATHS.map((p) => <PathEntry key={p.id} path={p} />)}
-        </div>
-      </section>
-
-      <MarksGuide player={player} />
-
-      <CategoryFilter active={filter} onChange={(f) => { setFilter(f); player.stop() }} counts={counts} />
-
-      <TableOfContents items={visible} />
-
-      {visible.map(({ s, n }) => (
-        <SurahCard key={s.id} surah={s} number={n} player={player} />
-      ))}
-
-      {visible.length === 0 && (
-        <p className="empty">এই বিষয়ে এখনো কোনো আয়াত যোগ করা হয়নি।</p>
-      )}
-
-      <Footer />
       <Player player={player} />
+      <BottomNav route={route} onSettings={openSettings} />
+
+      <Sheet open={sheet === 'settings'} onClose={() => setSheet(null)} title="পড়ার সেটিংস">
+        <SettingsPanel
+          prefs={prefs} update={update} toggleLayer={toggleLayer}
+          reciter={player.reciter} setReciter={player.setReciter}
+          onOpenMarks={openMarks}
+        />
+      </Sheet>
+      <Sheet open={sheet === 'marks'} onClose={() => setSheet(null)} title="তিলাওয়াতের চিহ্ন">
+        <MarksGuide player={player} />
+      </Sheet>
     </div>
   )
 }

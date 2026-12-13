@@ -5,6 +5,18 @@ anything to remember. This is the "update it day by day" file.
 
 ---
 
+## 2026-12-13 — অ্যাপের মতো চেহারা (app shell)
+- New shell: sticky app bar, phone tab bar (হোম · আয়াত · ধাপে ধাপে · সেটিংস),
+  top tabs on desktop. Hash routes `#/`, `#/ayat[/topic]`, `#/a/<id>`, `#/paths`.
+- Home is now short: Hijri date strip, intro, আজকের আয়াত, path cards, topic tiles.
+  Mobile home went from ~129 screens to ~3.
+- Ayat screen: search (Bangla/English/উচ্চারণ/"২:২৫৫") + one-row topic chips.
+- Settings sheet: Arabic and Bangla text size, show/hide layers, reciter, marks guide.
+- Lighter cards, full-width Arabic, Arabic-Indic verse numbers.
+- **Next:** more passages; maybe offline (PWA) caching.
+
+---
+
 ## 2026-12-13 — কিয়ামত · জান্নাত · জাহান্নাম
 - New categories **কিয়ামত, জান্নাত, জাহান্নাম** with filter chips.
 - Added 9 passages / 33 ayat, all with verified Arabic + full tajwid marks:

@@ -147,7 +147,7 @@ function End({ path }) {
       )}
       <div className="path-nav center">
         <button type="button" className="path-btn" onClick={() => go(path.id, 1)}>আবার শুরু থেকে</button>
-        <a className="path-btn ghost" href="#">সব আয়াতে ফিরে যাই</a>
+        <a className="path-btn ghost" href="#/paths">অন্য পথগুলো দেখি</a>
       </div>
     </section>
   )
@@ -173,7 +173,7 @@ export default function PathView({ path, step, player }) {
   return (
     <div className="path-view">
       <header className="path-top">
-        <a className="path-back" href="#">সব আয়াত</a>
+        <a className="path-back" href="#/paths">সব পথ</a>
         {i !== 0 && <a className="path-title-sm" href={`#/path/${path.id}/0`}>{path.short}</a>}
       </header>
       {i === 0 && <Intro path={path} />}
