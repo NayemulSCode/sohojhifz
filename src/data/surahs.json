@@ -966,6 +966,60 @@
     ]
   },
   {
+    "id": "s78-31",
+    "sura": 78,
+    "nameBn": "আন-নাবা",
+    "nameEn": "An-Nabaʾ",
+    "range": "আয়াত ৩১–৩৬",
+    "categories": [
+      "jannat"
+    ],
+    "ayat": [
+      {
+        "n": 31,
+        "arabic": "إِنَّ لِلۡمُتَّقِينَ مَفَازًا",
+        "uccaron": "ইন্না লিলমুত্তাকীনা মাফা–যা।",
+        "ortho": "নিশ্চয়ই মুত্তাকীদের জন্য রয়েছে সফলতা—",
+        "english": "Indeed, for the righteous is attainment —"
+      },
+      {
+        "n": 32,
+        "arabic": "حَدَآئِقَ وَأَعۡنَٰبࣰا",
+        "uccaron": "হাদা––'ইকা ওয়া আ‘না–বা।",
+        "ortho": "বাগান ও আঙুর,",
+        "english": "gardens and grapevines,"
+      },
+      {
+        "n": 33,
+        "arabic": "وَكَوَاعِبَ أَتۡرَابࣰا",
+        "uccaron": "ওয়া কাওয়া–‘ইবা আতরা–বা।",
+        "ortho": "সমবয়সী নবযৌবনা সঙ্গিনী,",
+        "english": "and companions of equal age,"
+      },
+      {
+        "n": 34,
+        "arabic": "وَكَأۡسࣰا دِهَاقࣰا",
+        "uccaron": "ওয়া কা'সান দিহা–কা।",
+        "ortho": "আর পরিপূর্ণ পানপাত্র।",
+        "english": "and a full cup."
+      },
+      {
+        "n": 35,
+        "arabic": "لَّا يَسۡمَعُونَ فِيهَا لَغۡوࣰا وَلَا كِذَّٰبࣰا",
+        "uccaron": "লা– ইয়াসমা‘ঊনা ফীহা– লাগওয়াঁও ওয়ালা– কিয্‌যা–বা।",
+        "ortho": "সেখানে তারা কোনো অর্থহীন কথা বা মিথ্যা শুনবে না।",
+        "english": "They will hear therein no idle talk and no falsehood —"
+      },
+      {
+        "n": 36,
+        "arabic": "جَزَآءࣰ مِّن رَّبِّكَ عَطَآءً حِسَابࣰا",
+        "uccaron": "জাযা––'আম মির রাব্বিকা ‘আতা––'আন হিসা–বা।",
+        "ortho": "এটা তোমার রবের পক্ষ থেকে প্রতিদান—যথেষ্ট পরিমাণ দান।",
+        "english": "a reward from your Lord, a generous gift made due."
+      }
+    ]
+  },
+  {
     "id": "s80-34",
     "sura": 80,
     "nameBn": "আবাসা",
@@ -1002,6 +1056,53 @@
         "uccaron": "লিকুল্লিম্‌রি'ইম মিনহুম ইয়াওমা'ইযিন শা'নুঁই ইউগনী–হ্‌।",
         "ortho": "সেদিন তাদের প্রত্যেকেরই এমন অবস্থা হবে, যা তাকে (অন্যদের থেকে) ব্যস্ত রাখবে।",
         "english": "For every one of them, on that Day, will be a matter enough to occupy him."
+      }
+    ]
+  },
+  {
+    "id": "s82-1",
+    "sura": 82,
+    "nameBn": "আল-ইনফিতার",
+    "nameEn": "Al-Infiṭār",
+    "range": "আয়াত ১–৫",
+    "categories": [
+      "kiyamot"
+    ],
+    "ayat": [
+      {
+        "n": 1,
+        "arabic": "إِذَا ٱلسَّمَآءُ ٱنفَطَرَتۡ",
+        "uccaron": "ইযাস সামা––'উন ফাতারাত।",
+        "ortho": "যখন আকাশ ফেটে যাবে,",
+        "english": "When the sky breaks apart,"
+      },
+      {
+        "n": 2,
+        "arabic": "وَإِذَا ٱلۡكَوَاكِبُ ٱنتَثَرَتۡ",
+        "uccaron": "ওয়া ইযাল কাওয়া–কিবুন তাসারাত।",
+        "ortho": "যখন নক্ষত্রগুলো ঝরে পড়বে,",
+        "english": "and when the stars fall, scattering,"
+      },
+      {
+        "n": 3,
+        "arabic": "وَإِذَا ٱلۡبِحَارُ فُجِّرَتۡ",
+        "uccaron": "ওয়া ইযাল বিহা–রু ফুজ্জিরাত।",
+        "ortho": "যখন সমুদ্রগুলোকে উত্তাল করে প্রবাহিত করা হবে,",
+        "english": "and when the seas are made to burst forth,"
+      },
+      {
+        "n": 4,
+        "arabic": "وَإِذَا ٱلۡقُبُورُ بُعۡثِرَتۡ",
+        "uccaron": "ওয়া ইযাল কুবূরু বু‘সিরাত।",
+        "ortho": "আর যখন কবরগুলো উন্মোচিত হবে,",
+        "english": "and when the graves are overturned —"
+      },
+      {
+        "n": 5,
+        "arabic": "عَلِمَتۡ نَفۡسࣱ مَّا قَدَّمَتۡ وَأَخَّرَتۡ",
+        "uccaron": "‘আলিমাত নাফসুম মা– কাদ্দামাত ওয়া আখখারাত।",
+        "ortho": "তখন প্রত্যেকে জানতে পারবে, সে কী আগে পাঠিয়েছে এবং কী পেছনে রেখে গেছে।",
+        "english": "each soul will know what it has put forward and what it has left behind."
       }
     ]
   },
@@ -1200,6 +1301,81 @@
         "uccaron": "না–রুন হা–মিয়াহ্‌।",
         "ortho": "প্রচণ্ড উত্তপ্ত আগুন।",
         "english": "A blazing Fire."
+      }
+    ]
+  },
+  {
+    "id": "s104-1",
+    "sura": 104,
+    "nameBn": "আল-হুমাযাহ",
+    "nameEn": "Al-Humazah",
+    "range": "সম্পূর্ণ সূরা",
+    "categories": [
+      "jahannam"
+    ],
+    "ayat": [
+      {
+        "n": 1,
+        "arabic": "وَيۡلࣱ لِّكُلِّ هُمَزَةࣲ لُّمَزَةٍ",
+        "uccaron": "ওয়াইলুল লিকুল্লি হুমাযাতিল লুমাযাহ্‌।",
+        "ortho": "ধ্বংস প্রত্যেক এমন ব্যক্তির, যে সামনে-পেছনে মানুষের নিন্দা করে,",
+        "english": "Woe to every slanderer and backbiter,"
+      },
+      {
+        "n": 2,
+        "arabic": "ٱلَّذِي جَمَعَ مَالࣰا وَعَدَّدَهُۥ",
+        "uccaron": "আল্লাযী– জামা‘আ মা–লাঁও ওয়া ‘আদ্দাদাহ্‌।",
+        "ortho": "যে সম্পদ জমা করে এবং বারবার গুনে রাখে।",
+        "english": "who amasses wealth and counts it over and over,"
+      },
+      {
+        "n": 3,
+        "arabic": "يَحۡسَبُ أَنَّ مَالَهُۥٓ أَخۡلَدَهُۥ",
+        "uccaron": "ইয়াহসাবু আন্না মা–লাহূ–– আখলাদাহ্‌।",
+        "ortho": "সে মনে করে, তার সম্পদ তাকে চিরকাল বাঁচিয়ে রাখবে।",
+        "english": "thinking that his wealth will make him immortal."
+      },
+      {
+        "n": 4,
+        "arabic": "كَلَّاۖ لَيُنۢبَذَنَّ فِي ٱلۡحُطَمَةِ",
+        "uccaron": "কাল্লা–, লাইউম্বাযান্না ফিল হুতামাহ্‌।",
+        "ortho": "কখনো নয়! তাকে অবশ্যই নিক্ষেপ করা হবে 'হুতামা'-য়।",
+        "english": "No! He will surely be thrown into the Crusher (al-Ḥuṭamah)."
+      },
+      {
+        "n": 5,
+        "arabic": "وَمَآ أَدۡرَىٰكَ مَا ٱلۡحُطَمَةُ",
+        "uccaron": "ওয়ামা–– আদরা–কা মাল হুতামাহ্‌।",
+        "ortho": "আর তুমি কি জানো, হুতামা কী?",
+        "english": "And what will make you know what the Crusher is?"
+      },
+      {
+        "n": 6,
+        "arabic": "نَارُ ٱللَّهِ ٱلۡمُوقَدَةُ",
+        "uccaron": "না–রুল্লা–হিল মূকাদাহ্‌।",
+        "ortho": "এটা আল্লাহর প্রজ্বলিত আগুন,",
+        "english": "It is the kindled Fire of Allah,"
+      },
+      {
+        "n": 7,
+        "arabic": "ٱلَّتِي تَطَّلِعُ عَلَى ٱلۡأَفۡـِٔدَةِ",
+        "uccaron": "আল্লাতী তাত্তালি‘উ ‘আলাল আফ'ইদাহ্‌।",
+        "ortho": "যা হৃদয় পর্যন্ত পৌঁছে যাবে।",
+        "english": "which rises over the hearts."
+      },
+      {
+        "n": 8,
+        "arabic": "إِنَّهَا عَلَيۡهِم مُّؤۡصَدَةࣱ",
+        "uccaron": "ইন্নাহা– ‘আলাইহিম মু'সাদাহ্‌।",
+        "ortho": "নিশ্চয়ই তা তাদের ওপর ঢেকে বন্ধ করে দেওয়া হবে,",
+        "english": "Indeed, it will be closed down upon them"
+      },
+      {
+        "n": 9,
+        "arabic": "فِي عَمَدࣲ مُّمَدَّدَةِۭ",
+        "uccaron": "ফী ‘আমাদিম মুমাদ্দাদাহ্‌।",
+        "ortho": "লম্বা লম্বা স্তম্ভে।",
+        "english": "in extended columns."
       }
     ]
   },
