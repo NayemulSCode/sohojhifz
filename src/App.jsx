@@ -9,6 +9,7 @@ import Sheet from './components/Sheet.jsx'
 import SettingsPanel from './components/SettingsPanel.jsx'
 import MarksGuide from './components/MarksGuide.jsx'
 import Player from './components/Player.jsx'
+import ScrollTop from './components/ScrollTop.jsx'
 import PathView from './components/PathView.jsx'
 import HomeView from './views/HomeView.jsx'
 import AyatView from './views/AyatView.jsx'
@@ -62,6 +63,7 @@ export default function App() {
         {view === 'path' && <PathView path={activePath} step={route.step} player={player} />}
       </main>
 
+      <ScrollTop />
       <Player player={player} />
       <BottomNav route={route} onSettings={openSettings} />
 

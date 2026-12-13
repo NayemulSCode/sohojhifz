@@ -83,3 +83,6 @@ export const LogoMark = (p) => (
     </g>
   </svg>
 )
+export const ArrowUpIcon = (p) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" {...line} {...p}><path d="M12 19V5" /><path d="m6 11 6-6 6 6" /></svg>
+)

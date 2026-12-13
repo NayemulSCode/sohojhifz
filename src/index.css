@@ -459,6 +459,28 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
 }
 .p-stop:hover { background: rgba(0, 0, 0, .32); color: #FBF5E6; }
 
+/* ---------- Back to top ---------- */
+.to-top {
+  position: fixed; right: 16px; bottom: 24px; z-index: 38;
+  width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--emerald);
+  background: color-mix(in oklab, var(--paper-2) 55%, transparent);
+  border: 1px solid color-mix(in oklab, var(--rule) 80%, transparent);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  box-shadow: 0 2px 10px -4px var(--shadow);
+  opacity: 0; transform: translateY(10px); pointer-events: none;
+  transition: opacity .2s, transform .2s, background .15s;
+}
+.to-top.is-shown { opacity: .78; transform: none; pointer-events: auto; }
+.to-top:hover, .to-top:focus-visible { opacity: 1; background: var(--paper-2); }
+.to-top svg { width: 20px; height: 20px; }
+.has-player .to-top { bottom: 96px; }
+@media (max-width: 760px) {
+  .to-top { right: 14px; bottom: calc(var(--tab-h) + var(--safe-b) + 14px); }
+  .has-player .to-top { bottom: calc(var(--tab-h) + var(--safe-b) + 86px); }
+}
+
 /* ---------- Sheet (settings, marks) ---------- */
 .sheet {
   border: 0; padding: 0; margin: auto; width: min(560px, calc(100vw - 32px)); max-height: min(86vh, 760px);
@@ -634,7 +656,7 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
 /* ---------- Print ---------- */
 @media print {
   body { background: #fff; }
-  .index, .appbar, .tabbar, .toolbar, .player, .play, .play-all, .path-nav, .path-listen, .path-top, .sheet, .votd-actions, .skip { display: none !important; }
+  .to-top, .index, .appbar, .tabbar, .toolbar, .player, .play, .play-all, .path-nav, .path-listen, .path-top, .sheet, .votd-actions, .skip { display: none !important; }
   .card { box-shadow: none; break-inside: avoid; }
   .main { padding: 0; }
   a { color: inherit; }
