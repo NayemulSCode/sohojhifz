@@ -6,6 +6,8 @@ A static **Vite + React** web app for Bangla speakers: curated Qur'anic
 Each entry shows **Arabic (Uthmani) · বাংলা উচ্চারণ · বাংলা অর্থ · English · recitation**.
 No backend — all content is static and audio streams from a public CDN.
 
+**Live:** https://sohojhifz.vercel.app — deployed on Vercel; every push to `master` redeploys automatically.
+
 ## Run it
 
 ```bash
