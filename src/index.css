@@ -302,7 +302,11 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
 .chip.is-on { background: var(--emerald); border-color: var(--emerald); color: #FBF5E6; font-weight: 600; }
 :root[data-theme="dark"] .chip.is-on { color: #0C1512; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip.is-on { color: #0C1512; } }
-.chip-n { font-size: 12px; opacity: .75; }
+.chip-n {
+  min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 600; line-height: 1; background: var(--uccaron-bg); color: var(--gold); border: 1px solid color-mix(in oklab, var(--gold-soft) 45%, transparent);
+}
+.chip.is-on .chip-n { background: rgba(255, 255, 255, .92); color: var(--emerald-deep); border-color: transparent; }
 @media (min-width: 761px) {
   .toolbar { position: static; border-bottom: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
   .chips { flex-wrap: wrap; overflow: visible; margin: 10px 0 0; padding: 0; }
@@ -329,7 +333,7 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
   background: none; border: 0; border-bottom: 1px dotted var(--rule); padding: 10px 6px; min-height: 44px;
 }
 .index-list button:hover .ix-name { color: var(--emerald); }
-.ix-num { font-family: var(--ui); font-size: 13px; color: var(--gold); min-width: 22px; }
+.ix-num { font-family: var(--ui); font-size: 14px; font-weight: 700; color: var(--gold); min-width: 24px; }
 .ix-name { font-weight: 600; font-size: 15.5px; color: var(--ink); line-height: 1.4; }
 .ix-range { margin-left: auto; font-family: var(--ui); font-size: 12.5px; color: var(--ink-soft); white-space: nowrap; }
 .empty { text-align: center; color: var(--ink-soft); padding: 48px 0; font-family: var(--ui); }
@@ -347,9 +351,10 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
   border-bottom: 1px solid var(--rule);
 }
 .card-head .num {
-  flex: 0 0 36px; width: 36px; height: 36px; border-radius: 11px; display: flex; align-items: center; justify-content: center;
-  font-family: var(--ui); font-size: 14px; font-weight: 600; color: var(--emerald);
-  background: color-mix(in oklab, var(--emerald) 10%, transparent);
+  flex: 0 0 38px; min-width: 38px; height: 38px; padding: 0 4px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--ui); font-size: 15px; font-weight: 700; line-height: 1; color: var(--gold);
+  background: var(--uccaron-bg); border: 1.5px solid var(--gold-soft);
 }
 .card-title { min-width: 0; flex: 1 1 auto; }
 .surah-bn { margin: 0; font-size: 18.5px; font-weight: 700; color: var(--ink); line-height: 1.35; }
@@ -371,7 +376,7 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
 .ayah:last-child { border-bottom: 0; }
 .ayah.is-current { margin: 0 -18px; padding-left: 18px; padding-right: 18px; background: var(--uccaron-bg); }
 .ayah-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.ayah-no { font-family: var(--ui); font-size: 13px; color: var(--gold); font-weight: 600; letter-spacing: .3px; }
+.ayah-no { font-family: var(--ui); font-size: 14px; color: var(--gold); font-weight: 600; letter-spacing: .3px; }
 
 .arabic {
   font-family: 'Amiri', serif; font-size: var(--ar-size); line-height: 2.1;
