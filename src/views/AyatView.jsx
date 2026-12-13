@@ -51,6 +51,14 @@ export default function AyatView({ route, player, onOpenMarks }) {
     return () => clearTimeout(t)
   }, [route.focus])
 
+  // jump to a card without changing the topic filter
+  const jumpTo = (id) => {
+    const el = document.getElementById(id)
+    if (!el) return
+    el.scrollIntoView({ block: 'start', behavior: 'smooth' })
+    el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600)
+  }
+
   const catLabel = cat === 'all' ? 'সব আয়াত' : (cats.find((c) => c.slug === cat) || {}).bn
 
   return (
@@ -82,6 +90,26 @@ export default function AyatView({ route, player, onOpenMarks }) {
           <button type="button" className="text-btn" onClick={onOpenMarks}>চিহ্নের মানে</button>
         </p>
       </div>
+
+      {visible.length > 0 && (
+        <details className="index" key={cat + (q ? ':q' : '')} open={cat !== 'all' || !!q}>
+          <summary>
+            <span>সূচি</span>
+            <span className="index-n">{toBn(visible.length)}টি অংশ</span>
+          </summary>
+          <ol className="index-list">
+            {visible.map(({ s, n }) => (
+              <li key={s.id}>
+                <button type="button" onClick={() => jumpTo(s.id)}>
+                  <span className="ix-num">{toBn(n)}</span>
+                  <span className="ix-name">{s.nameBn}</span>
+                  <span className="ix-range">{s.range}</span>
+                </button>
+              </li>
+            ))}
+          </ol>
+        </details>
+      )}
 
       {visible.map(({ s, n }) => (
         <SurahCard key={s.id} surah={s} number={n} player={player} />

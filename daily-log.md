@@ -13,6 +13,8 @@ anything to remember. This is the "update it day by day" file.
 - Ayat screen: search (Bangla/English/উচ্চারণ/"২:২৫৫") + one-row topic chips.
 - Settings sheet: Arabic and Bangla text size, show/hide layers, reciter, marks guide.
 - Lighter cards, full-width Arabic, Arabic-Indic verse numbers.
+- Brought back the সূচি (index) on the ayat screen: opens by itself when a topic
+  is chosen or a search is typed, folded for "সব"; tapping a name scrolls to it.
 - Added Ṭā-Hā 20:25–28 (রাব্বিশরাহ লী সাদরী…) to দোয়া; Arabic verified.
 - **Next:** more passages; maybe offline (PWA) caching.
 
