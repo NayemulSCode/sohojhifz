@@ -54,6 +54,8 @@ the Qiyāmah / Jannah / Jahannam set (33 ayāt) was added fully marked on 2026-1
 - **Batch 4:** Baqarah 201, Āl ʿImrān 133, Furqān 65-66, Raḥmān 46, Taḥrīm 6,
   ʿAbasa 34-37, Fajr 27-30, Az-Zalzalah (full), Al-Qāriʿah (full),
   An-Nabaʾ 31-36, Al-Infiṭār 1-5, Al-Humazah (full)
+- **Batch 5 (জীবনের উদ্দেশ্য):** Ṭūr 35-36, Āl ʿImrān 185 & 190-191, Muʾminūn 115,
+  Mulk 2, Ḥadīd 20, ʿAnkabūt 69, Raʿd 28
 
 Keep the same scheme when adding new verses. `––` is always placed from the
 authoritative maddah sign; a quick coverage check: no `uccaron` should be left

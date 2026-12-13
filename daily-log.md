@@ -13,6 +13,10 @@ anything to remember. This is the "update it day by day" file.
 - Also tagged Baqarah 25 & Fuṣṣilat 30 → জান্নাত, Baqarah 284 & Ḥashr 18 → কিয়ামত.
 - Later: added An-Nabaʾ 31-36 (জান্নাত), Al-Infiṭār 1-5 (কিয়ামত), Al-Humazah full (জাহান্নাম).
 - Now 54 passages / 138 ayat.
+- New category **জীবনের উদ্দেশ্য** (first chip): Ṭūr 35-36, Āl ʿImrān 190-191 & 185,
+  Muʾminūn 115, Mulk 2 (added to the Mulk card), Ḥadīd 20, ʿAnkabūt 69, Raʿd 28;
+  Dhāriyāt 56 also tagged. These are the 9 steps of the planned seeker's path.
+- Now 61 passages / 148 ayat. **Next:** build the ধাপে ধাপে পথ section.
 
 ---
 
